@@ -28,13 +28,13 @@ applications:
     valueFiles:
       - values.yaml
   - name: ollama
-    enabled: true
+    enabled: false
     namespace: ollama
     path: platforms/ai/ollama
     valueFiles:
       - values.yaml
   - name: open-webui
-    enabled: true
+    enabled: false
     namespace: open-webui
     path: platforms/ai/open-webui
     valueFiles:

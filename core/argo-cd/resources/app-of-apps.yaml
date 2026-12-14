@@ -14,6 +14,10 @@ spec:
     helm:
       valueFiles:
         - ../bootstraps.yaml
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
   destination:
     server: https://kubernetes.default.svc
     namespace: argo
