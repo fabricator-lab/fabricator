@@ -13,7 +13,7 @@ spec:
         name: bitwarden-secretsmanager
         kind: ClusterSecretStore
     remoteRef:
-      key: d95b2732-ed9d-4ca8-a020-b2bc010b9baf
+      key: 9606dbfd-03b7-4705-9729-b52800bd5e80
       version: v1
 ---
 apiVersion: external-secrets.io/v1beta1
@@ -31,5 +31,5 @@ spec:
         name: bitwarden-secretsmanager
         kind: ClusterSecretStore
     remoteRef:
-      key: /security/keycloak/keycloak-pg-secret/keycloak-pg-password
+      key: ae2a7546-2a81-450f-b38c-b52800bda24f
       version: v1
